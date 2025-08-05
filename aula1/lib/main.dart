@@ -1,11 +1,7 @@
+import 'package:aula1/home_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  tiposdeDados();
-  estruturasDecontrole();
-  helloWorld("João");
-  ehPar(2);
-  listasEMapas();
   runApp(const MyApp());
 }
 
@@ -16,75 +12,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a purple toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const HomePage(),
     );
   }
-}
-
-void tiposdeDados() {
-  int idade = 25;
-  double altura = 1.85;
-  String nome = "João";
-  bool estudante = true;
-
-  print('--- Tipos de Dados ---');
-  print('Idade: $idade');
-  print('Altura: $altura');
-  print('Nome: $nome');
-  print('Estudante: $estudante');
-}
-
-void estruturasDecontrole() {
-  int idade = 17;
-
-  print('--- Estruturas de Controle ---');
-  if (idade >= 18) {
-    print('Você é maior de idade.');
-  } else {
-    print('Você é menor de idade.');
-  }
-}
-
-String helloWorld(String nome) {
-  return 'Olá, $nome!';
-}
-
-bool ehPar(int numero) {
-  return numero % 2 == 0;
-}
-
-void listasEMapas() {
-  print('--- Listas e Maps ---');
-  List<int> numeros = [1, 2, 3, 4, 5];
-  numeros.forEach((numeros) => print("Numero: $numeros"));
-
-  Map<String, String> capital = {
-    "Brasil": "Brasília",
-    "França": "Paris",
-    "Japão": "Tóquio",
-  };
-  capital.forEach((pais, cidade) {
-    print("A capital de $pais é $cidade");
-  });
 }
 
 class MyHomePage extends StatefulWidget {
