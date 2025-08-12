@@ -1,4 +1,4 @@
-
+import 'package:aula1/app_routes.dart';
 import 'package:flutter/material.dart';
 
 class CustomButton extends StatelessWidget {
@@ -6,18 +6,11 @@ class CustomButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ElevatedButton(
-      onPressed: () {
-        
-        print('Voce pressionou o botão personalizado parabens !');
+    return FloatingActionButton(onPressed:()
+      {
+        Navigator.pushNamed(context, AppRoutes.detalhes);
       },
-      child: const Text('Aperta aqui pra ve!'),
-      style: ElevatedButton.styleFrom(
-        foregroundColor: Colors.white, backgroundColor: Colors.deepOrange,
-        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-        textStyle: const TextStyle(fontSize: 20),
-      ),
+      child: const Icon(Icons.add),
     );
-
   }
 }
